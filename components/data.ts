@@ -115,6 +115,11 @@ export const PREVIOUS_TEAM: TeamMember[] = [
     image: "/assets/team-shayan.png",
   },
   {
+    name: "Callan Chu",
+    role: "Subteam Head of Sponsor & Outreach",
+    image: "/assets/team-callan.png",
+  },
+  {
     name: "Lachlan Chu",
     role: "COO",
     image: "/assets/team-lachlan.jpg",
@@ -128,11 +133,6 @@ export const PREVIOUS_TEAM: TeamMember[] = [
     name: "Max Spivakovsky",
     role: "CFO",
     image: "/assets/team-max.jpg",
-  },
-  {
-    name: "Callan Chu",
-    role: "Subteam Head of Sponsor & Outreach",
-    image: "/assets/team-callan.png",
   },
   { image: "/assets/team-previous-1.jpg" },
   { image: "/assets/team-previous-2.jpg" },
