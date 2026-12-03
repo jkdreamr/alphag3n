@@ -140,8 +140,16 @@ export const PREVIOUS_TEAM: TeamMember[] = [
 ];
 
 export const UPCOMING_TEAM: TeamMember[] = [
-  { name: "Deion Hsu", image: "/assets/team-upcoming-1.jpg" },
-  { name: "Nicholas Li", image: "/assets/team-upcoming-2.jpg" },
+  {
+    name: "Deion Hsu",
+    role: "Upcoming High School CEO",
+    image: "/assets/team-upcoming-1.jpg",
+  },
+  {
+    name: "Nicholas Li",
+    role: "Upcoming High School CAIO and CTO",
+    image: "/assets/team-upcoming-2.jpg",
+  },
 ];
 
 // Event highlights — completed 2026 events
