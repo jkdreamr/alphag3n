@@ -60,10 +60,10 @@ export default function NewsCTA() {
 
             <Reveal className="mt-8">
               <div className="rounded-3xl border border-violet-brand/50 bg-gradient-to-r from-violet-brand/25 to-ink-950/70 px-6 py-5 sm:px-7">
-                <h3 className="font-display text-3xl font-700 text-white sm:text-4xl">
+                <h3 className="font-display text-4xl font-700 text-white sm:text-5xl">
                   2027 Plans
                 </h3>
-                <p className="mt-1 text-sm text-violet-200">Coming Soon</p>
+                <p className="mt-1 text-base text-violet-200 sm:text-lg">Coming Soon...</p>
               </div>
             </Reveal>
 

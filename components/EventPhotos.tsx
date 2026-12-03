@@ -1,6 +1,3 @@
-"use client";
-
-import { useState, type CSSProperties } from "react";
 import Image from "next/image";
 
 const photos = [
@@ -31,17 +28,10 @@ const photos = [
 ];
 
 export default function EventPhotos() {
-  const [paused, setPaused] = useState(false);
-
   return (
     <section aria-label="ALPHAG3N event photos">
       <div className="mask-fade-x group flex overflow-hidden py-2 motion-reduce:[mask-image:none] motion-reduce:overflow-x-auto">
-        <div
-          className={`flex w-max motion-safe:animate-marquee motion-safe:group-hover:[animation-play-state:paused] ${
-            paused ? "[animation-play-state:paused]" : ""
-          }`}
-          style={{ "--marquee-duration": "46s" } as CSSProperties}
-        >
+        <div className="flex w-max [--marquee-duration:26s] motion-safe:animate-marquee motion-safe:group-hover:[animation-play-state:paused]">
           {[...photos, ...photos].map(({ alt, ...photo }, index) => {
             const duplicate = index >= photos.length;
             return (
@@ -62,15 +52,6 @@ export default function EventPhotos() {
             );
           })}
         </div>
-      </div>
-      <div className="shell mt-2 flex justify-end motion-reduce:hidden">
-        <button
-          type="button"
-          onClick={() => setPaused((current) => !current)}
-          className="rounded-full border border-white/15 bg-ink-900 px-4 py-2 text-sm text-white/75 transition-colors hover:border-violet-brand hover:text-white focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-violet-300"
-        >
-          {paused ? "Resume photos" : "Pause photos"}
-        </button>
       </div>
     </section>
   );
