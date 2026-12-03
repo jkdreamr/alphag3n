@@ -40,7 +40,7 @@ export const SERVICES = [
     image: "/assets/img-daf69.png",
     imageAlt: "Sketch of a vintage microphone",
     body: "We interview prominent figures in the Web3 and AI industry. Such interviewees include Dan Kim (VP of Business Development at Coinbase), Sanchan Saxena (Former VP of Products at Coinbase), and Surojit Chatterjee (Former CPO at Coinbase). Upcoming interviewees include Jaeson Ma (founder and CEO of OP3N), Priyanka Mathishara (president of Stanford Blockchain Club), and Bonfire (creator of LiveToken.co and NFT collection PIELAND).",
-    cta: { label: "Youtube", href: LINKS.youtube },
+    cta: null,
   },
   {
     id: "resources",
@@ -134,14 +134,14 @@ export const PREVIOUS_TEAM: TeamMember[] = [
     role: "CFO",
     image: "/assets/team-max.jpg",
   },
-  { image: "/assets/team-previous-1.jpg" },
-  { image: "/assets/team-previous-2.jpg" },
-  { image: "/assets/team-previous-3.jpg" },
+  { name: "Mason Choey", image: "/assets/team-previous-1.jpg" },
+  { name: "Tate Bregman", image: "/assets/team-previous-2.jpg" },
+  { name: "Ani Velega", image: "/assets/team-previous-3.jpg" },
 ];
 
 export const UPCOMING_TEAM: TeamMember[] = [
-  { image: "/assets/team-upcoming-1.jpg" },
-  { image: "/assets/team-upcoming-2.jpg" },
+  { name: "Deion Hsu", image: "/assets/team-upcoming-1.jpg" },
+  { name: "Nicholas Li", image: "/assets/team-upcoming-2.jpg" },
 ];
 
 // Event highlights — completed 2026 events
@@ -154,19 +154,19 @@ export const EVENTS: {
   cta: { label: string; href: string };
 }[] = [
   {
-    id: "hai-2026",
-    tag: "Recap · 2026",
-    status: "Completed",
-    title: "HAI Hackathon 2026",
-    body: "Our 2026 HAI Hackathon brought together the sharpest high-school builders across Web3 and AI for a weekend of hacking, mentorship, and demos. Huge thanks to everyone who built with us — the projects were incredible.",
-    cta: { label: "View the Recap", href: LINKS.applyHackathon },
-  },
-  {
     id: "taiwan-2026",
     tag: "Recap · 2026",
     status: "Completed",
     title: "Taiwan Conference 2026",
     body: "ALPHAG3N's 2026 Taiwan Conference brought together 120+ participants for a one-day exploration of Physical AI, featuring guest speakers, workshops, networking, and discussions about how AI is moving into robotics, hardware, sensors, and intelligent systems.",
     cta: { label: "View the Recap", href: "/taiwan-conference-2026" },
+  },
+  {
+    id: "hai-2026",
+    tag: "Recap · 2026",
+    status: "Completed",
+    title: "HAI Hackathon 2026",
+    body: "Our 2026 HAI Hackathon brought together the sharpest high-school builders across Web3 and AI for a weekend of hacking, mentorship, and demos. Huge thanks to everyone who built with us — the projects were incredible.",
+    cta: { label: "View the Recap", href: LINKS.applyHackathon },
   },
 ];

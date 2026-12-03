@@ -7,14 +7,10 @@ const g = (slug: string, n: number) =>
     (_, i) => `/assets/archive/${slug}/${String(i + 1).padStart(2, "0")}.webp`
   );
 
-// pick specific image numbers (used to exclude decorative/stock frames)
-const pick = (slug: string, nums: number[]) =>
-  nums.map((n) => `/assets/archive/${slug}/${String(n).padStart(2, "0")}.webp`);
-
-const jpgGallery = (slug: string, n: number) =>
-  Array.from(
-    { length: n },
-    (_, i) => `/assets/archive/${slug}/${String(i + 1).padStart(2, "0")}.jpg`
+// Pick specific photos in display order.
+const pick = (slug: string, nums: number[], extension = "webp") =>
+  nums.map(
+    (n) => `/assets/archive/${slug}/${String(n).padStart(2, "0")}.${extension}`
   );
 
 export type Person = { name: string; bio: string; image: string };
@@ -52,6 +48,7 @@ export type EventPage = {
   schedule?: { day?: string; time: string; title: string; body?: string }[];
   faqs?: { q: string; a: string }[];
   gallery?: string[];
+  galleryBeforeEligibility?: boolean;
   showSponsors?: boolean;
 };
 
@@ -136,7 +133,11 @@ export const ARCHIVE: Record<string, ArchivePage> = {
         body: "Physical AI describes artificial intelligence that can interact with and respond to the real world. By combining software with robotics, hardware, sensors, automation, and other intelligent systems, it extends AI beyond screens and into the environments where people live and work. The conference gave students an accessible introduction to why this shift matters and how they can participate in shaping it.",
       },
     ],
-    gallery: jpgGallery("taiwan-conference-2026", 16),
+    gallery: pick(
+      "taiwan-conference-2026",
+      [14, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 15, 16],
+      "jpg"
+    ),
   },
 
   "stanford-hackathon-2026": {
@@ -150,6 +151,8 @@ export const ARCHIVE: Record<string, ArchivePage> = {
     date: "May 23rd – 24th, 2026 · 8:30 AM – 9:00 PM",
     location: "Stanford University, California",
     hero: "/assets/archive/stanford-hackathon-2026/hero.webp",
+    gallery: g("stanford-hackathon-2026/gallery", 21),
+    galleryBeforeEligibility: true,
     prize: {
       amount: "$5,000 in Prizes",
       note: "Raffle prizes included free merchandise, gift cards, and software licenses — plus the opportunity to meet with VC founders among other perks!",

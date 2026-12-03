@@ -6,7 +6,7 @@ import { SOCIALS, Mail, Pin } from "./icons";
 
 const CONTACT = [
   { Icon: Mail, label: "Email", value: LINKS.email, href: `mailto:${LINKS.email}` },
-  { Icon: Pin, label: "Location", value: "San Francisco, California", href: null },
+  { Icon: Pin, label: "Location", value: "Palo Alto, California", href: null },
 ];
 
 export default function Footer() {

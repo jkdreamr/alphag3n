@@ -3,6 +3,7 @@ import Hero from "@/components/Hero";
 import NewsCTA from "@/components/NewsCTA";
 import Conference from "@/components/Conference";
 import Vision from "@/components/Vision";
+import EventPhotos from "@/components/EventPhotos";
 import Services from "@/components/Services";
 import Stats from "@/components/Stats";
 import Sponsors from "@/components/Sponsors";
@@ -25,6 +26,7 @@ export default function Home() {
         <Conference />
         <MarqueeBand />
         <Vision />
+        <EventPhotos />
         <Services />
         <Stats />
         <Sponsors />

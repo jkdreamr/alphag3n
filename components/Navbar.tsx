@@ -133,12 +133,12 @@ export default function Navbar() {
                       transition={{ duration: 0.2 }}
                       className="absolute right-0 top-full w-64 pt-3"
                     >
-                      <div className="glass ring-gradient overflow-hidden rounded-2xl p-2">
+                      <div className="overflow-hidden rounded-2xl border border-violet-brand/50 bg-ink-950/90 bg-gradient-to-br from-violet-brand/30 to-violet-brand/10 p-2 backdrop-blur-xl">
                         {NAV_ARCHIVE.map((item) => (
                           <Link
                             key={item.label}
                             href={item.href}
-                            className="group/link flex items-center justify-between rounded-xl px-3.5 py-2.5 text-sm text-white/70 transition-colors hover:bg-white/5 hover:text-white"
+                            className="group/link flex items-center justify-between rounded-xl px-3.5 py-2.5 text-sm text-violet-200 transition-colors hover:bg-violet-brand/20 hover:text-violet-100 focus-visible:bg-violet-brand/20 focus-visible:text-violet-100"
                           >
                             {item.label}
                             <ArrowUpRight className="h-3.5 w-3.5 opacity-0 transition-opacity group-hover/link:opacity-100" />
@@ -207,7 +207,7 @@ export default function Navbar() {
                   </motion.a>
                 ))}
               </div>
-              <p className="mt-8 font-mono text-xs uppercase tracking-[0.3em] text-white/40">
+              <p className="mt-8 font-mono text-xs uppercase tracking-[0.3em] text-violet-300">
                 Conferences & Archive
               </p>
               <div className="mt-3 flex flex-col gap-1">
@@ -216,7 +216,7 @@ export default function Navbar() {
                     key={item.label}
                     href={item.href}
                     onClick={() => setOpen(false)}
-                    className="flex items-center justify-between py-2 text-white/60"
+                    className="flex items-center justify-between py-2 text-violet-200 transition-colors hover:text-violet-100 focus-visible:text-violet-100"
                   >
                     {item.label}
                     <ArrowUpRight className="h-4 w-4" />

@@ -143,18 +143,30 @@ function BackBar() {
 }
 
 /* ---------- masonry photo gallery ---------- */
-function PhotoGallery({ images, name }: { images: string[]; name: string }) {
+function PhotoGallery({
+  images,
+  name,
+  ordered = false,
+}: {
+  images: string[];
+  name: string;
+  ordered?: boolean;
+}) {
   return (
     <section className="shell py-12">
       <Reveal>
         <Kicker>Photos</Kicker>
       </Reveal>
       <Reveal delay={0.05}>
-        <div className="mt-8 columns-1 gap-4 sm:columns-2 lg:columns-3">
+        <div className={`mt-8 gap-4 ${
+          ordered ? "grid items-start sm:grid-cols-2 lg:grid-cols-3" : "columns-1 sm:columns-2 lg:columns-3"
+        }`}>
           {images.map((src, i) => (
             <div
               key={src}
-              className="ring-gradient group relative mb-4 block break-inside-avoid overflow-hidden rounded-2xl border border-white/10"
+              className={`ring-gradient group relative overflow-hidden rounded-2xl border border-white/10 ${
+                ordered ? "aspect-[3/2] bg-ink-900" : "mb-4 block break-inside-avoid"
+              }`}
             >
               {/* eslint-disable-next-line @next/next/no-img-element */}
               <img
@@ -162,7 +174,9 @@ function PhotoGallery({ images, name }: { images: string[]; name: string }) {
                 alt={`${name} photo ${i + 1}`}
                 loading="lazy"
                 decoding="async"
-                className="block h-auto w-full transition-transform duration-500 group-hover:scale-[1.03]"
+                className={`block w-full transition-transform duration-500 group-hover:scale-[1.03] ${
+                  ordered ? "h-full object-contain" : "h-auto"
+                }`}
               />
               <div className="pointer-events-none absolute inset-0 bg-gradient-to-t from-ink-950/30 to-transparent opacity-0 transition-opacity duration-300 group-hover:opacity-100" />
             </div>
@@ -176,6 +190,9 @@ function PhotoGallery({ images, name }: { images: string[]; name: string }) {
 /* ---------- event page ---------- */
 function EventView({ p }: { p: EventPage }) {
   const kind = /hackathon/i.test(p.name) ? "Hackathon" : "Conference";
+  const gallery = p.gallery && p.gallery.length > 0 && (
+    <PhotoGallery images={p.gallery} name={p.name} ordered={p.galleryBeforeEligibility} />
+  );
   return (
     <>
       <PageHero
@@ -375,6 +392,8 @@ function EventView({ p }: { p: EventPage }) {
           </section>
         ))}
 
+      {p.galleryBeforeEligibility && gallery}
+
       {p.eligibility && (
         <section className="shell py-10">
           <Reveal>
@@ -464,7 +483,7 @@ function EventView({ p }: { p: EventPage }) {
           </section>
         ))}
 
-      {p.gallery && p.gallery.length > 0 && <PhotoGallery images={p.gallery} name={p.name} />}
+      {!p.galleryBeforeEligibility && gallery}
 
       {p.faqs && (
         <section className="shell py-12">
