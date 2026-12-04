@@ -25,28 +25,35 @@ const photos = [
     width: 1290,
     height: 962,
   },
+  {
+    src: "/assets/archive/seoul-conference-2024/25.webp",
+    alt: "Seoul Conference 2024 attendees posing together at LIKELION HQ",
+    width: 1800,
+    height: 1350,
+  },
 ];
 
 export default function EventPhotos() {
   return (
     <section aria-label="ALPHAG3N event photos">
-      <div className="mask-fade-x group flex overflow-hidden py-2 motion-reduce:[mask-image:none] motion-reduce:overflow-x-auto">
-        <div className="flex w-max [--marquee-duration:26s] motion-safe:animate-marquee motion-safe:group-hover:[animation-play-state:paused]">
+      <div className="group flex overflow-hidden py-2 sm:mask-fade-x motion-reduce:[mask-image:none] motion-reduce:overflow-x-auto">
+        <div className="flex w-max flex-none [--marquee-duration:9s] sm:[--marquee-duration:16s] motion-safe:animate-marquee motion-safe:[@media(hover:hover)]:group-hover:[animation-play-state:paused]">
           {[...photos, ...photos].map(({ alt, ...photo }, index) => {
             const duplicate = index >= photos.length;
             return (
               <div
                 key={`${photo.src}-${index}`}
                 aria-hidden={duplicate || undefined}
-                className={`mx-2 flex-none overflow-hidden rounded-2xl border border-violet-brand/30 sm:mx-3 sm:rounded-3xl ${
+                className={`mx-1 flex-none overflow-hidden rounded-xl border border-violet-brand/30 sm:mx-3 sm:rounded-3xl ${
                   duplicate ? "motion-reduce:hidden" : ""
                 }`}
               >
                 <Image
                   {...photo}
                   alt={duplicate ? "" : alt}
-                  sizes="(min-width: 1024px) 572px, (min-width: 640px) 456px, 85vw"
-                  className="h-[min(48vw,12rem)] w-auto sm:h-64 lg:h-80"
+                  loading="eager"
+                  sizes="(min-width: 1024px) 480px, (min-width: 640px) 384px, 30vw"
+                  className="aspect-[3/2] h-auto w-[30vw] bg-ink-900 object-contain sm:w-96 lg:w-[30rem]"
                 />
               </div>
             );

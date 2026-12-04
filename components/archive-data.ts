@@ -405,7 +405,10 @@ export const ARCHIVE: Record<string, ArchivePage> = {
       },
     ],
     stats: [{ value: "100+", label: "Members" }],
-    gallery: g("seoul-conference-2024", 24),
+    gallery: [
+      ...pick("seoul-conference-2024", [25, 26]),
+      ...g("seoul-conference-2024", 24),
+    ],
   },
 
   "snu-conference-2023": {
