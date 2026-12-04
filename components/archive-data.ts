@@ -421,7 +421,7 @@ export const ARCHIVE: Record<string, ArchivePage> = {
     location: "Seoul National University",
     hero: "/assets/archive/snu-conference-2023/hero.webp",
     stats: [{ value: "50+", label: "Participants" }],
-    gallery: g("snu-conference-2023", 3),
+    gallery: pick("snu-conference-2023", [4, 5, 1, 2, 3]),
   },
 
   "stanford-conference-2023": {
