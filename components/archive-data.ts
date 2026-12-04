@@ -362,8 +362,8 @@ export const ARCHIVE: Record<string, ArchivePage> = {
         cards: [
           {
             title: "Applications of AI in Healthcare and Ethics of AI",
-            subtitle: "Led by Max Spivakovsky and Daniel Koo",
-            body: "The recent popularity of generative AI by student populations has sparked debate as to the potential role of AI in learning, which Max and Daniel have grappled with throughout high school. This workshop will not only touch on the ethics of AI in the academic community but also involve an interactive segment on building AI models from scratch. Students will use radiology images to train an AI model and iterate the model architecture based on its performance, giving students a glimpse into the process of implementing AI in healthcare. All levels of experience are welcome!",
+            subtitle: "Led by Daniel Koo and Max Spivakovsky",
+            body: "The recent popularity of generative AI by student populations has sparked debate as to the potential role of AI in learning, which Daniel and Max have grappled with throughout high school. This workshop will not only touch on the ethics of AI in the academic community but also involve an interactive segment on building AI models from scratch. Students will use radiology images to train an AI model and iterate the model architecture based on its performance, giving students a glimpse into the process of implementing AI in healthcare. All levels of experience are welcome!",
             image: "/assets/archive/doshisha-conference-2025/06.webp",
           },
           {
