@@ -264,7 +264,7 @@ function EventView({ p }: { p: EventPage }) {
             </Reveal>
           </div>
           {p.introPhoto && (
-            <Reveal delay={0.12} className="mt-8 max-w-4xl">
+            <Reveal delay={0.12} className="mx-auto mt-8 max-w-4xl">
               <Image
                 {...p.introPhoto}
                 sizes="(min-width: 944px) 896px, calc(100vw - 3rem)"
