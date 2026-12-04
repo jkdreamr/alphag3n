@@ -263,6 +263,15 @@ function EventView({ p }: { p: EventPage }) {
               </p>
             </Reveal>
           </div>
+          {p.introPhoto && (
+            <Reveal delay={0.12} className="mt-8 max-w-4xl">
+              <Image
+                {...p.introPhoto}
+                sizes="(min-width: 944px) 896px, calc(100vw - 3rem)"
+                className="h-auto w-full rounded-3xl border border-white/10"
+              />
+            </Reveal>
+          )}
         </section>
       )}
 

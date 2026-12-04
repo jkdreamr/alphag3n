@@ -27,6 +27,7 @@ export type EventPage = {
   hero: string;
   partner?: string;
   intro?: string;
+  introPhoto?: { src: string; alt: string; width: number; height: number };
   comingSoon?: boolean;
   prize?: { amount: string; note: string };
   eligibility?: string[];
@@ -302,6 +303,12 @@ export const ARCHIVE: Record<string, ArchivePage> = {
     hero: "/assets/archive/doshisha-conference-2025/hero.webp",
     intro:
       "ALPHAG3N at Doshisha aims to educate students on the transformative role of AI in healthcare, fostering a deeper understanding through expert talks and hands-on learning, while also promoting cultural exchange and global networking.",
+    introPhoto: {
+      src: "/assets/archive/doshisha-conference-2025/group-photo.jpg",
+      alt: "Doshisha Conference 2025 attendees posing together in a classroom",
+      width: 1290,
+      height: 962,
+    },
     highlights: [
       {
         title: "AI and Healthcare",
@@ -354,6 +361,12 @@ export const ARCHIVE: Record<string, ArchivePage> = {
           "This session centers around the goal of inspiring Japanese high schoolers to become problem-solvers in their communities while exercising responsibility and caution with their use of AI. The ALPHAG3N team designed three interactive, 1-hour workshops to provide students with actionable frameworks and strategies to carry forward with them in their education and daily life.",
         cards: [
           {
+            title: "Applications of AI in Healthcare and Ethics of AI",
+            subtitle: "Led by Max Spivakovsky and Daniel Koo",
+            body: "The recent popularity of generative AI by student populations has sparked debate as to the potential role of AI in learning, which Max and Daniel have grappled with throughout high school. This workshop will not only touch on the ethics of AI in the academic community but also involve an interactive segment on building AI models from scratch. Students will use radiology images to train an AI model and iterate the model architecture based on its performance, giving students a glimpse into the process of implementing AI in healthcare. All levels of experience are welcome!",
+            image: "/assets/archive/doshisha-conference-2025/06.webp",
+          },
+          {
             title: "How to Identify and Build Research Skills Through Projects",
             subtitle: "Led by Kian Salimi",
             body: "Based on a framework developed by Kian Salimi for high school students to acquire independent research skills. With a focus on encouraging students to approach passion projects with intentionality—first clearly identifying the skills they want to learn, then constructing a roadmap of checkpoints and self-assessments, and finally designing a project around skills rather than external metrics—this workshop teaches an innovative, student-centered approach to learning outside the classroom.",
@@ -364,12 +377,6 @@ export const ARCHIVE: Record<string, ArchivePage> = {
             subtitle: "Led by Shayan Salimi and Aidin Salimi",
             body: "Shayan and Aidin created a healthcare communication app to address the needs of patients and physicians in their community. This hands-on workshop uses examples from their journey coupled with interactive activities to explore how design thinking can be used to address real-world social challenges. Students will engage in activities such as needfinding, ideation, prototyping, and testing to develop innovative, human-centered solutions that make a meaningful impact.",
             image: "/assets/archive/doshisha-conference-2025/05.webp",
-          },
-          {
-            title: "Applications of AI in Healthcare and Ethics of AI",
-            subtitle: "Led by Max Spivakovsky and Daniel Koo",
-            body: "The recent popularity of generative AI by student populations has sparked debate as to the potential role of AI in learning, which Max and Daniel have grappled with throughout high school. This workshop will not only touch on the ethics of AI in the academic community but also involve an interactive segment on building AI models from scratch. Students will use radiology images to train an AI model and iterate the model architecture based on its performance, giving students a glimpse into the process of implementing AI in healthcare. All levels of experience are welcome!",
-            image: "/assets/archive/doshisha-conference-2025/06.webp",
           },
         ],
       },

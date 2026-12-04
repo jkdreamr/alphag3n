@@ -14,12 +14,6 @@ const photos = [
     height: 1200,
   },
   {
-    src: "/assets/archive/stanford-conference-2023/15.webp",
-    alt: "Stanford Conference 2023 group photo on the palm-lined campus walkway",
-    width: 1100,
-    height: 671,
-  },
-  {
     src: "/assets/archive/doshisha-conference-2025/group-photo.jpg",
     alt: "Doshisha Conference 2025 attendees posing together in a classroom",
     width: 1290,
@@ -31,13 +25,19 @@ const photos = [
     width: 1800,
     height: 1350,
   },
+  {
+    src: "/assets/archive/stanford-conference-2023/15.webp",
+    alt: "Stanford Conference 2023 group photo on the palm-lined campus walkway",
+    width: 1100,
+    height: 671,
+  },
 ];
 
 export default function EventPhotos() {
   return (
     <section aria-label="ALPHAG3N event photos">
       <div className="group flex overflow-hidden py-2 sm:mask-fade-x motion-reduce:[mask-image:none] motion-reduce:overflow-x-auto">
-        <div className="flex w-max flex-none [--marquee-duration:12s] sm:[--marquee-duration:21.333s] motion-safe:animate-marquee motion-safe:[@media(hover:hover)]:group-hover:[animation-play-state:paused]">
+        <div className="flex w-max flex-none [--marquee-duration:24s] sm:[--marquee-duration:42.666s] motion-safe:animate-marquee motion-safe:[@media(hover:hover)]:group-hover:[animation-play-state:paused]">
           {[...photos, ...photos].map(({ alt, ...photo }, index) => {
             const duplicate = index >= photos.length;
             return (
