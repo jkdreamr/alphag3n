@@ -1,9 +1,9 @@
 import Navbar from "@/components/Navbar";
 import Hero from "@/components/Hero";
 import NewsCTA from "@/components/NewsCTA";
-import Conference from "@/components/Conference";
 import Vision from "@/components/Vision";
 import EventPhotos from "@/components/EventPhotos";
+import Conference from "@/components/Conference";
 import Services from "@/components/Services";
 import Stats from "@/components/Stats";
 import Sponsors from "@/components/Sponsors";
@@ -23,10 +23,10 @@ export default function Home() {
       <main>
         <Hero />
         <NewsCTA />
-        <Conference />
-        <MarqueeBand />
         <Vision />
         <EventPhotos />
+        <Conference />
+        <MarqueeBand />
         <Services />
         <Stats />
         <Sponsors />
