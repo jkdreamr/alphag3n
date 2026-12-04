@@ -37,7 +37,7 @@ export default function EventPhotos() {
   return (
     <section aria-label="ALPHAG3N event photos">
       <div className="group flex overflow-hidden py-2 sm:mask-fade-x motion-reduce:[mask-image:none] motion-reduce:overflow-x-auto">
-        <div className="flex w-max flex-none [--marquee-duration:9s] sm:[--marquee-duration:16s] motion-safe:animate-marquee motion-safe:[@media(hover:hover)]:group-hover:[animation-play-state:paused]">
+        <div className="flex w-max flex-none [--marquee-duration:12s] sm:[--marquee-duration:21.333s] motion-safe:animate-marquee motion-safe:[@media(hover:hover)]:group-hover:[animation-play-state:paused]">
           {[...photos, ...photos].map(({ alt, ...photo }, index) => {
             const duplicate = index >= photos.length;
             return (
